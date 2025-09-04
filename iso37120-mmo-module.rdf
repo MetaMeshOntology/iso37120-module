@@ -1,0 +1,268 @@
+<?xml version="1.0"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:foaf="http://xmlns.com/foaf/0.1/"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xmlns:iso37120="http://purl.org/mit/mmo/modules/iso37120#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:obo="http://purl.obolibrary.org/obo/"
+    xmlns:mmo="http://purl.org/mit/mmo">
+
+    <!-- Metadata block describing the ISO 37120 ontology module and its publication details. -->    
+    <!-- Contains versioning, licensing, authorship and rights declarations. -->
+    <owl:Ontology rdf:about="http://purl.org/mit/mmo/modules/iso37120">
+        <obo:iaoIAO_0000115 rdf:resource="http://purl.obolibrary.org/obo/iao.owl"/>
+        <dc:title>ISO 37120 Ontology Module for Meta Mesh Ontology</dc:title>
+        <dcterms:title>ISO 37120 Ontology Module for Meta Mesh Ontology</dcterms:title>
+        <dcterms:contributor>Dr. Rogério Blitz</dcterms:contributor>
+        <dcterms:creator rdf:resource="https://orcid.org/0000-0002-4505-4593"/>
+        <dcterms:created>2025-05-07</dcterms:created>
+        <dcterms:modified>2025-09-04</dcterms:modified>
+        <dcterms:hasVersion>0.1.0</dcterms:hasVersion>
+        <dcterms:isVersionOf rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <!--<dcterms:issued>2025-XX-XX</dcterms:issued>-->
+        <dcterms:license rdf:resource="https://opensource.org/licenses/MIT"/>
+        <dcterms:publisher>Dr. Rogério Blitz</dcterms:publisher>
+        <dcterms:rights>This work is licensed under the MIT License.</dcterms:rights>
+        <dcterms:rightsHolder>Dr. Rogério Blitz</dcterms:rightsHolder>
+        <rdfs:label>ISO 37120 Ontology Module</rdfs:label>
+        <rdfs:comment>
+            This module integrates selected concepts from the ISO 37120 indicators into the Meta Mesh Ontology,
+            supporting semantic alignment of urban sustainability metrics.
+        </rdfs:comment>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1.0</owl:versionInfo>
+        <skos:changeNote rdf:resource="https://www.w3.org/2009/08/skos-reference/skos.html"/>
+    </owl:Ontology>
+
+    <!-- http://xmlns.com/foaf/0.1/person -->
+    <foaf:Person rdf:about="https://orcid.org/0000-0002-4505-4593">
+        <foaf:name>Dr. Rogério Blitz</foaf:name>
+    </foaf:Person>
+
+    <!-- Declares the ISO 37120 integration as a formal MMO ontology module. -->
+    <!-- Enables modular reuse and refinement of ToDo concepts. -->
+    <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/iso37120">
+        <rdfs:label>ISO 37120 Integration Module</rdfs:label>
+        <mmo:hasDomain>urban sustainability and city performance indicators</mmo:hasDomain>
+        <mmo:isBFOCompliant xsd:datatype="xsd:boolean">true</mmo:isBFOCompliant>
+        <mmo:scope>specific</mmo:scope>
+        <mmo:useCase>Integration of ISO 37120 concepts into the MMO</mmo:useCase>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/iso37120#ThematicArea"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/iso37120#Environment"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/iso37120#UrbanPlanning"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/iso37120#Transportation"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/iso37120#PM25Indicator"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/iso37120#GreenAreaIndicator"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/iso37120#OzoneIndicator"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/iso37120#NoisePollutionIndicator"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/iso37120#PTTPCIndicator"/>
+    </mmo:OntologyModule>
+
+    <!-- Category superclass for ISO 37120 indicator domains. -->
+    <!-- Organizes indicators by thematic relevance. -->
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#ThematicArea">
+        <rdfs:label xml:lang="en">Thematic Area</rdfs:label>
+        <rdfs:comment xml:lang="en">Abstract category grouping related sustainability indicators according to ISO 37120 thematic domains.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="mmo:IndependentEntity"/>
+        <rdfs:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0020020"/>
+    </owl:Class>
+
+    <!-- Represents the ISO 37120 domain for environmental data. -->
+    <!-- Used as external parent for indicators like air quality or pollution. -->
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#Environment">
+        <rdfs:label xml:lang="en">Environment</rdfs:label>
+        <rdfs:comment xml:lang="en">Thematic area covering environmental indicators as categorized in ISO 37120.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://purl.org/mit/mmo/modules/iso37120#ThematicArea"/>
+        <rdfs:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <rdfs:seeAlso rdf:resource="https://sdg-indikatoren.de/en/11/"/>
+        <rdfs:seeAlso rdf:resource="https://sdg-indikatoren.de/en/13/"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/NaturalBearingEntity"/>
+        <skos:closeMatch rdf:resource="https://sdg-indikatoren.de/en/11/"/>
+        <skos:closeMatch rdf:resource="https://sdg-indikatoren.de/en/13/"/>   
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.org/mit/mmo/modules/iso37120#Environment"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+        <owl:annotatedTarget rdf:resource="https://sdg-indikatoren.de/en/11/"/>
+        <skos:notation rdf:datatype="xsd:string">11</skos:notation>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.org/mit/mmo/modules/iso37120#Environment"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+        <owl:annotatedTarget rdf:resource="https://sdg-indikatoren.de/en/13/"/>
+        <skos:notation rdf:datatype="xsd:string">13</skos:notation>
+    </owl:Axiom>
+
+    <!-- Covers indicators related to urban spatial development. -->
+    <!-- Includes green space and planning metrics. -->
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#UrbanPlanning"/>
+        <rdfs:label xml:lang="en">Urban Planning</rdfs:label>
+        <rdfs:comment xml:lang="en">Thematic area focused on spatial and land use planning indicators in ISO 37120.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://purl.org/mit/mmo/modules/iso37120#ThematicArea"/>
+        <rdfs:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <rdfs:seeAlso rdf:resource="https://sdg-indikatoren.de/en/11/"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/GovernanceBearingEntity"/>
+        <skos:exactMatch rdf:resource="https://sdg-indikatoren.de/en/11/"/>
+        <skos:notation rdf:datatype="xsd:string">11</skos:notation>
+    </owl:Class>
+
+    <!-- Contains transport-related urban sustainability indicators. -->
+    <!-- Reflects mobility, access, and usage efficiency. -->
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#Transportation"/>
+        <rdfs:label xml:lang="en">Transportation</rdfs:label>
+        <rdfs:comment xml:lang="en">Thematic area encompassing urban mobility and transport performance indicators in ISO 37120.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://purl.org/mit/mmo/modules/iso37120#ThematicArea"/>
+        <rdfs:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <rdfs:seeAlso rdf:resource="https://sdg-indikatoren.de/en/11/"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/TechnicalBearingEntity"/>
+        <skos:exactMatch rdf:resource="https://sdg-indikatoren.de/en/11.2.1"/>
+        <skos:notation rdf:datatype="xsd:string">11.2.1</skos:notation>
+    </owl:Class>
+
+    <!-- Measures harmful particulate exposure in air. -->
+    <!-- Supports fine-grained environmental quality assessments. -->
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#PM25Indicator">
+        <rdfs:label>Fine particulate matter (PM2.5) concentration</rdfs:label>
+        <rdfs:comment xml:lang="en">
+            This indicator measures the concentration of fine particulate matter (PM2.5) in the ambient air, 
+            which poses serious health risks, particularly for the respiratory and cardiovascular systems.
+        </rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <rdfs:seeAlso rdf:resource="https://sdg-indikatoren.de/en/11/"/>
+        <rdfs:seeAlso rdf:resource="https://sdg-indikatoren.de/en/3/"/>        
+        <mmo:hasExternalParent rdf:resource="http://purl.org/mit/mmo/modules/iso37120#Environment"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/NaturalPhenotypeQuality"/>
+        <mmo:isMappedTo rdf:resource="http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#PM2.5_concentration"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <mmo:hasSource>ISO 37120</mmo:hasSource>
+        <dcterms:source>ISO 37120 Concept PM25Indicator</dcterms:source>   
+        <skos:exactMatch rdf:resource="https://sdg-indikatoren.de/en/11.6.1"/>
+        <skos:closeMatch rdf:resource="https://sdg-indikatoren.de/en/3.9.1"/>
+        <skos:closeMatch rdf:resource="http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#PM2.5_concentration"/>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.org/mit/mmo/modules/iso37120#PM25Indicator"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2004/02/skos/core#exactMatch"/>
+        <owl:annotatedTarget rdf:resource="https://sdg-indikatoren.de/en/11/"/>
+        <skos:notation rdf:datatype="xsd:string">11.6.1</skos:notation>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.org/mit/mmo/modules/iso37120#PM25Indicator"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+        <owl:annotatedTarget rdf:resource="https://sdg-indikatoren.de/en/3/"/>
+        <skos:notation rdf:datatype="xsd:string">3.9.1</skos:notation>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.org/mit/mmo/modules/iso37120#PM25Indicator"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+        <owl:annotatedTarget rdf:resource="http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#PM2.5_concentration"/>
+        <rdfs:comment xml:lang="en">Mapped to the GCI Pollution ontology concept 'PM2.5_concentration', which structurally defines the same phenomenon using mass/volume unit semantics.</rdfs:comment>
+        <skos:notation rdf:datatype="xsd:string">GCI-Pollution:PM2.5_concentration</skos:notation>
+    </owl:Axiom>
+
+    <!-- Tracks per capita access to public green areas. -->
+    <!-- Indicates livability and urban planning efficiency. -->
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#GreenAreaIndicator">
+        <rdfs:label>Green area per 100,000 population</rdfs:label>
+        <rdfs:comment xml:lang="en">
+            This indicator measures the total area of publicly accessible green spaces in a city, 
+            standardized per 100,000 inhabitants, reflecting urban livability and environmental quality.
+        </rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/> 
+        <rdfs:seeAlso rdf:resource="https://sdg-indikatoren.de/en/11/"/>       
+        <mmo:hasExternalParent rdf:resource="http://purl.org/mit/mmo/modules/iso37120#UrbanPlanning"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/NaturalPhenotypeQuality"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <mmo:hasSource>ISO 37120</mmo:hasSource>
+        <dcterms:source>ISO 37120 Concept GreenAreaIndicator</dcterms:source>     
+        <skos:exactMatch rdf:resource="https://sdg-indikatoren.de/en/11-7-1/"/>
+        <skos:notation rdf:datatype="xsd:string">11.7.1</skos:notation>     
+    </owl:Class>
+
+    <!-- Documents urban ozone levels from air monitoring. -->
+    <!-- Relevant for respiratory public health research. -->
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#OzoneIndicator">
+        <rdfs:label>O3 (Ozone) concentration</rdfs:label>
+        <rdfs:comment xml:lang="en">
+            This indicator represents the concentration of ground-level ozone (O₃) in ambient air, 
+            a harmful pollutant that can trigger respiratory problems and aggravate cardiovascular diseases.
+        </rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <rdfs:seeAlso rdf:resource="https://sdg-indikatoren.de/en/3/"/>       
+        <mmo:hasExternalParent rdf:resource="http://purl.org/mit/mmo/modules/iso37120#Environment"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/NaturalPhenotypeQuality"/>
+        <mmo:isMappedTo rdf:resource="http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#O3_concentration"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <mmo:hasSource>ISO 37120</mmo:hasSource>
+        <dcterms:source>ISO 37120 Concept OzoneIndicator</dcterms:source>       
+        <skos:closeMatch rdf:resource="https://sdg-indikatoren.de/en/3-9-1/"/>
+        <skos:closeMatch rdf:resource="http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#O3_concentration"/>
+        <skos:closeMatch rdf:resource="https://uts.nlm.nih.gov/umls/concept/C0030106"/>
+        <skos:notation rdf:datatype="xsd:string">3.9.1</skos:notation>       
+    </owl:Class>
+
+    <!-- Evaluates ambient noise impact in urban zones. -->
+    <!-- Correlates with mental health and urban stress. -->
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#NoisePollutionIndicator">
+        <rdfs:label>Noise pollution</rdfs:label>
+        <rdfs:comment xml:lang="en">
+            This indicator assesses the extent of environmental noise exposure in urban areas, 
+            which can negatively affect physical and mental health, sleep quality, and overall well-being.
+        </rdfs:comment> 
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>   
+        <rdfs:seeAlso rdf:resource="https://sdg-indikatoren.de/en/3/"/>    
+        <mmo:hasExternalParent rdf:resource="http://purl.org/mit/mmo/modules/iso37120#Environment"/>    
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/NaturalPhenotypeQuality"/>
+        <mmo:isMappedTo rdf:resource="http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#Noise_pollution_concentration"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <mmo:hasSource>ISO 37120</mmo:hasSource>
+        <dcterms:source>ISO 37120 Concept NoisePollutionIndicator</dcterms:source>   
+        <skos:closeMatch rdf:resource="http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#Noise_pollution_concentration"/>
+        <skos:closeMatch rdf:resource="http://snomed.info/id/102412001"/>
+        <skos:relatedMatch rdf:resource="https://sdg-indikatoren.de/en/3-4-1/"/>
+        <skos:notation rdf:datatype="xsd:string">3.4.1</skos:notation>        
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.org/mit/mmo/modules/iso37120#NoisePollutionIndicator"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+        <owl:annotatedTarget rdf:resource="http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#Noise_pollution_concentration"/>
+        <rdfs:comment xml:lang="en">Mapped to GCI Pollution Ontology concept 'Noise_pollution_concentration', which defines a measurement of noise exposure in decibels.</rdfs:comment>
+        <skos:notation rdf:datatype="xsd:string">GCI:Noise_pollution_concentration</skos:notation>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.org/mit/mmo/modules/iso37120#NoisePollutionIndicator"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+        <owl:annotatedTarget rdf:resource="http://snomed.info/id/102412001"/>
+        <rdfs:comment xml:lang="en">Mapped to SNOMED CT concept 102412001, representing noise pollution as a recognized environmental health event.</rdfs:comment>
+        <skos:notation rdf:datatype="xsd:string">SNOMEDCT:102412001</skos:notation>
+    </owl:Axiom>
+
+    <!-- Captures transport usage relative to population. -->
+    <!-- Reflects public transit availability and demand. -->
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#PTTPCIndicator">
+        <rdfs:label>Annual number of public transport trips per capita</rdfs:label>
+        <rdfs:comment xml:lang="en">
+            This indicator captures the total number of public transport trips taken annually, 
+            normalized by the city’s population, serving as a measure of urban mobility and transit system usage.
+        </rdfs:comment>     
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>  
+        <rdfs:seeAlso rdf:resource="https://sdg-indikatoren.de/en/11/"/> 
+        <mmo:hasExternalParent rdf:resource="http://purl.org/mit/mmo/modules/iso37120#Transportation"/>       
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/TechnicalPerformanceQuality"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/iso37120"/>
+        <mmo:hasSource>ISO 37120</mmo:hasSource>
+        <dcterms:source>ISO 37120 Concept PTTPCIndicator</dcterms:source>      
+        <skos:exactMatch rdf:resource="https://sdg-indikatoren.de/en/11-2-1/"/>
+        <skos:notation rdf:datatype="xsd:string">11.2.1</skos:notation>      
+    </owl:Class>
+
+</rdf:RDF>
