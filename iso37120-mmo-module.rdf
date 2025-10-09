@@ -102,7 +102,7 @@
 
     <!-- Covers indicators related to urban spatial development. -->
     <!-- Includes green space and planning metrics. -->
-    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#UrbanPlanning"/>
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#UrbanPlanning">
         <rdfs:label xml:lang="en">Urban Planning</rdfs:label>
         <rdfs:comment xml:lang="en">Thematic area focused on spatial and land use planning indicators in ISO 37120.</rdfs:comment>
         <rdfs:subClassOf rdf:resource="http://purl.org/mit/mmo/modules/iso37120#ThematicArea"/>
@@ -116,7 +116,7 @@
 
     <!-- Contains transport-related urban sustainability indicators. -->
     <!-- Reflects mobility, access, and usage efficiency. -->
-    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#Transportation"/>
+    <owl:Class rdf:about="http://purl.org/mit/mmo/modules/iso37120#Transportation">
         <rdfs:label xml:lang="en">Transportation</rdfs:label>
         <rdfs:comment xml:lang="en">Thematic area encompassing urban mobility and transport performance indicators in ISO 37120.</rdfs:comment>
         <rdfs:subClassOf rdf:resource="http://purl.org/mit/mmo/modules/iso37120#ThematicArea"/>
