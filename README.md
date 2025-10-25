@@ -42,7 +42,7 @@ If you use this ontology module in your work, please cite:
 > Meta Mesh Ontology – ISO 37120 Module  
 > Version 1.0.0 (2025-09-20)  
 > MetaMeshOntology GitHub  
-> [https://github.com/MetaMeshOntology/ISO 37120-module](https://github.com/MetaMeshOntology/ISO 37120-module)  
+> [https://github.com/MetaMeshOntology/ISO37120-module](https://github.com/MetaMeshOntology/ISO37120-module)  
 
 ## 🛠 Contributing
 
@@ -51,7 +51,7 @@ Contributions are welcome! Please open issues or submit pull requests via GitHub
 ## 📬 Contact
 
 To get involved or reach out to the maintainers, join our [Slack Workspace](https://metameshontology.slack.com).  
-You can directly join the ISO 37120 discussion channel here: [#ISO 37120-module](https://metameshontology.slack.com/archives/C09NELBJVH9).  
+You can directly join the ISO 37120 discussion channel here: [#ISO37120-module](https://metameshontology.slack.com/archives/C09NELBJVH9).  
 Maintained by the [Meta Mesh Ontology Team](https://github.com/MetaMeshOntology).
 
 ---
