@@ -1,0 +1,223 @@
+@prefix cdf: <http://purl.org/mit/mmo/cdf#> .
+
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+@prefix iso37120: <http://purl.org/mit/mmo/modules/iso37120#> .
+
+@prefix mmo: <http://purl.org/mit/mmo#> .
+
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+iso37120:GreenAreaIndicator a owl:Class ;
+    rdfs:label "Green area per 100 , 000 population"@en ;
+ dcterms:source "ISO 37120 Concept GreenAreaIndicator" ;
+    mmo:hasExternalParent iso37120:UrbanPlanning ;
+    mmo:hasSource "ISO 37120" ;
+    mmo:isConstantRefinementOf cdf:NaturalPhenotypeQuality ;
+    mmo:isPartOfModule iso37120:Module ;
+    rdfs:comment "This indicator measures the total area of publicly accessible green spaces in a city , standardized per 100 , 000 inhabitants , reflecting urban livability and environmental quality."@en ;
+    rdfs:isDefinedBy <http://purl.org/mit/mmo/modules/iso37120> ;
+    rdfs:seeAlso <https://sdg-indikatoren.de/en/11/> ;
+    skos:exactMatch <https://sdg-indikatoren.de/en/11-7-1/> ;
+    skos:notation "11.7.1"^^<xsd:string> .
+
+iso37120:OzoneIndicator a owl:Class ;
+    rdfs:label "O3 (Ozone) concentration"@en ;
+ dcterms:source "ISO 37120 Concept OzoneIndicator" ;
+    mmo:hasExternalParent iso37120:Environment ;
+    mmo:hasSource "ISO 37120" ;
+    mmo:isConstantRefinementOf cdf:NaturalPhenotypeQuality ;
+    mmo:isMappedTo <http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#O3_concentration> ;
+    mmo:isPartOfModule iso37120:Module ;
+    rdfs:comment "This indicator represents the concentration of ground-level ozone (O₃) in ambient air , a harmful pollutant that can trigger respiratory problems and aggravate cardiovascular diseases."@en ;
+    rdfs:isDefinedBy <http://purl.org/mit/mmo/modules/iso37120> ;
+    rdfs:seeAlso <https://sdg-indikatoren.de/en/3/> ;
+    skos:closeMatch <http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#O3_concentration> ,
+ <https://sdg-indikatoren.de/en/3-9-1/> ,
+ <https://uts.nlm.nih.gov/umls/concept/C0030106> ;
+    skos:notation "3.9.1"^^<xsd:string> .
+
+iso37120:PTTPCIndicator a owl:Class ;
+    rdfs:label "Annual number of public transport trips per capita"@en ;
+ dcterms:source "ISO 37120 Concept PTTPCIndicator" ;
+    mmo:hasExternalParent iso37120:Transportation ;
+    mmo:hasSource "ISO 37120" ;
+    mmo:isConstantRefinementOf cdf:TechnicalPerformanceQuality ;
+    mmo:isPartOfModule iso37120:Module ;
+    rdfs:comment "This indicator captures the total number of public transport trips taken annually , normalized by the city’s population , serving as a measure of urban mobility and transit system usage."@en ;
+    rdfs:isDefinedBy <http://purl.org/mit/mmo/modules/iso37120> ;
+    rdfs:seeAlso <https://sdg-indikatoren.de/en/11/> ;
+    skos:exactMatch <https://sdg-indikatoren.de/en/11-2-1/> ;
+    skos:notation "11.2.1"^^<xsd:string> .
+
+<https://orcid.org/0000-0002-4505-4593> a foaf:Person ;
+    rdfs:label "Dr. Rogério Blitz"@en ;
+    rdfs:comment "Ontology creator identified via ORCID."@en ;
+ foaf:name "Dr. Rogério Blitz" .
+
+iso37120:Transportation a owl:Class ;
+    rdfs:label "Transportation"@en ;
+    mmo:isConstantRefinementOf cdf:TechnicalBearingEntity ;
+    mmo:isPartOfModule iso37120:Module ;
+    rdfs:comment "Thematic area encompassing urban mobility and transport performance indicators in ISO 37120."@en ;
+    rdfs:isDefinedBy <http://purl.org/mit/mmo/modules/iso37120> ;
+    rdfs:seeAlso <https://sdg-indikatoren.de/en/11/> ;
+    rdfs:subClassOf iso37120:ThematicArea ;
+    skos:exactMatch <https://sdg-indikatoren.de/en/11.2.1> ;
+    skos:notation "11.2.1"^^<xsd:string> .
+
+iso37120:UrbanPlanning a owl:Class ;
+    rdfs:label "Urban Planning"@en ;
+    mmo:isConstantRefinementOf cdf:GovernanceBearingEntity ;
+    mmo:isPartOfModule iso37120:Module ;
+    rdfs:comment "Thematic area focused on spatial and land use planning indicators in ISO 37120."@en ;
+    rdfs:isDefinedBy <http://purl.org/mit/mmo/modules/iso37120> ;
+    rdfs:seeAlso <https://sdg-indikatoren.de/en/11/> ;
+    rdfs:subClassOf iso37120:ThematicArea ;
+    skos:exactMatch <https://sdg-indikatoren.de/en/11/> ;
+    skos:notation "11"^^<xsd:string> .
+
+iso37120:NoisePollutionIndicator a owl:Class ;
+    rdfs:label "Noise pollution"@en ;
+ dcterms:source "ISO 37120 Concept NoisePollutionIndicator" ;
+    mmo:hasExternalParent iso37120:Environment ;
+    mmo:hasSource "ISO 37120" ;
+    mmo:isConstantRefinementOf cdf:NaturalPhenotypeQuality ;
+    mmo:isMappedTo <http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#Noise_pollution_concentration> ;
+    mmo:isPartOfModule iso37120:Module ;
+    rdfs:comment "This indicator assesses the extent of environmental noise exposure in urban areas , which can negatively affect physical and mental health , sleep quality , and overall well-being."@en ;
+    rdfs:isDefinedBy <http://purl.org/mit/mmo/modules/iso37120> ;
+    rdfs:seeAlso <https://sdg-indikatoren.de/en/3/> ;
+    skos:closeMatch <http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#Noise_pollution_concentration> ,
+ <http://snomed.info/id/102412001> ;
+    skos:notation "3.4.1"^^<xsd:string> ;
+    skos:relatedMatch <https://sdg-indikatoren.de/en/3-4-1/> .
+
+iso37120:PM25Indicator a owl:Class ;
+    rdfs:label "Fine particulate matter (PM2.5) concentration"@en ;
+ dcterms:source "ISO 37120 Concept PM25Indicator" ;
+    mmo:hasExternalParent iso37120:Environment ;
+    mmo:hasSource "ISO 37120" ;
+    mmo:isConstantRefinementOf cdf:NaturalPhenotypeQuality ;
+    mmo:isMappedTo <http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#PM2.5_concentration> ;
+    mmo:isPartOfModule iso37120:Module ;
+    rdfs:comment "This indicator measures the concentration of fine particulate matter (PM2.5) in the ambient air , which poses serious health risks , particularly for the respiratory and cardiovascular systems."@en ;
+    rdfs:isDefinedBy <http://purl.org/mit/mmo/modules/iso37120> ;
+    rdfs:seeAlso <https://sdg-indikatoren.de/en/11/> ,
+ <https://sdg-indikatoren.de/en/3/> ;
+    skos:closeMatch <http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#PM2.5_concentration> ,
+ <https://sdg-indikatoren.de/en/3.9.1> ;
+    skos:exactMatch <https://sdg-indikatoren.de/en/11.6.1> .
+
+iso37120:ThematicArea a owl:Class ;
+    rdfs:label "Thematic Area"@en ;
+    mmo:isConstantRefinementOf obo:IAO_0020020 ;
+    mmo:isPartOfModule iso37120:Module ;
+    rdfs:comment "Abstract category grouping related sustainability indicators according to ISO 37120 thematic domains."@en ;
+    rdfs:isDefinedBy <http://purl.org/mit/mmo/modules/iso37120> ;
+    rdfs:subClassOf <mmo:IndependentEntity> .
+
+iso37120:Environment a owl:Class ;
+    rdfs:label "Environment"@en ;
+    mmo:isConstantRefinementOf cdf:NaturalBearingEntity ;
+    mmo:isPartOfModule iso37120:Module ;
+    rdfs:comment "Thematic area covering environmental indicators as categorized in ISO 37120."@en ;
+    rdfs:isDefinedBy <http://purl.org/mit/mmo/modules/iso37120> ;
+    rdfs:seeAlso <https://sdg-indikatoren.de/en/11/> ,
+ <https://sdg-indikatoren.de/en/13/> ;
+    rdfs:subClassOf iso37120:ThematicArea ;
+    skos:closeMatch <https://sdg-indikatoren.de/en/11/> ,
+ <https://sdg-indikatoren.de/en/13/> .
+
+iso37120:Module a mmo:OntologyModule ;
+    rdfs:label "ISO 37120 Integration Module"@en ;
+    mmo:definesClass iso37120:Environment ,
+ iso37120:GreenAreaIndicator ,
+ iso37120:NoisePollutionIndicator ,
+ iso37120:OzoneIndicator ,
+ iso37120:PM25Indicator ,
+ iso37120:PTTPCIndicator ,
+ iso37120:ThematicArea ,
+ iso37120:Transportation ,
+ iso37120:UrbanPlanning ;
+    mmo:hasScope "specific" ;
+    mmo:hasUseCase "Integration of ISO 37120 concepts into the MMO" ;
+    mmo:isBFOCompliant "true" .
+
+<http://purl.org/mit/mmo/modules/iso37120> a owl:Ontology ;
+    rdfs:label "ISO 37120 Ontology Module"@en ;
+ dc:description "This module integrates selected concepts from the ISO 37120 indicators into the Meta Mesh Ontology , supporting semantic alignment of urban sustainability metrics."@en ;
+ dc:license <https://creativecommons.org/licenses/by/4.0/> ;
+ dc:title "ISO 37120 Ontology Module for Meta Mesh Ontology" ;
+ dcterms:contributor "Dr. Rogério Blitz" ;
+ dcterms:created "2025-05-07" ;
+ dcterms:creator <https://orcid.org/0000-0002-4505-4593> ;
+ dcterms:hasVersion "1.0.0" ;
+ dcterms:isVersionOf <http://purl.org/mit/mmo/modules/iso37120> ;
+ dcterms:issued "2025-10-30" ;
+ dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+ dcterms:modified "2025-10-30" ;
+ dcterms:publisher "Dr. Rogério Blitz" ;
+ dcterms:rights "This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0)." ;
+ dcterms:rightsHolder "Dr. Rogério Blitz" ;
+ dcterms:title "ISO 37120 Ontology Module for Meta Mesh Ontology" ;
+    rdfs:comment "This module integrates selected concepts from the ISO 37120 indicators into the Meta Mesh Ontology , supporting semantic alignment of urban sustainability metrics." ;
+    owl:versionInfo "1.0.0"^^xsd:string ;
+    skos:changeNote <https://www.w3.org/2009/08/skos-reference/skos.html> .
+
+[] a owl:Axiom ;
+    rdfs:comment "Mapped to SNOMED CT concept 102412001 , representing noise pollution as a recognized environmental health event."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource iso37120:NoisePollutionIndicator ;
+    owl:annotatedTarget <http://snomed.info/id/102412001> ;
+    skos:notation "SNOMEDCT:102412001"^^<xsd:string> .
+
+[] a owl:Axiom ;
+    rdfs:comment "Mapped to GCI Pollution Ontology concept 'Noise_pollution_concentration' , which defines a measurement of noise exposure in decibels."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource iso37120:NoisePollutionIndicator ;
+    owl:annotatedTarget <http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#Noise_pollution_concentration> ;
+    skos:notation "GCI:Noise_pollution_concentration"^^<xsd:string> .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource iso37120:Environment ;
+    owl:annotatedTarget <https://sdg-indikatoren.de/en/11/> ;
+    skos:notation "11"^^<xsd:string> .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource iso37120:PM25Indicator ;
+    owl:annotatedTarget <https://sdg-indikatoren.de/en/3/> ;
+    skos:notation "3.9.1"^^<xsd:string> .
+
+[] a owl:Axiom ;
+    rdfs:comment "Mapped to the GCI Pollution ontology concept 'PM2.5_concentration' , which structurally defines the same phenomenon using mass/volume unit semantics."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource iso37120:PM25Indicator ;
+    owl:annotatedTarget <http://ontology.eil.utoronto.ca/GCI/Environment/Pollution.owl#PM2.5_concentration> ;
+    skos:notation "GCI-Pollution:PM2.5_concentration"^^<xsd:string> .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:exactMatch ;
+    owl:annotatedSource iso37120:PM25Indicator ;
+    owl:annotatedTarget <https://sdg-indikatoren.de/en/11/> ;
+    skos:notation "11.6.1"^^<xsd:string> .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource iso37120:Environment ;
+    owl:annotatedTarget <https://sdg-indikatoren.de/en/13/> ;
+    skos:notation "13"^^<xsd:string> .
